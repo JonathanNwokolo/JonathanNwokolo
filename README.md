@@ -7,7 +7,7 @@
 <a href="https://jonathannwokolo.com"><img src="https://img.shields.io/badge/Portfólio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/></a>
 <a href="https://www.linkedin.com/in/jonathannwokolo"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"/></a>
 <a href="https://web-curriculo-amber.vercel.app"><img src="https://img.shields.io/badge/Currículo-0891B2?style=for-the-badge" alt="Currículo"/></a>
-<a href="mailto:devnwokolo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=devnwokolo@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
@@ -73,6 +73,6 @@ Já que chegou até aqui, descubra [qual é a sua classe no GitHub RPG](https://
 
 <div align="center">
 
-Tem uma vaga, um projeto ou um bug com boa história? **[Me chama no LinkedIn](https://www.linkedin.com/in/jonathannwokolo).**
+Tem uma vaga, um projeto ou um bug com boa história? **[Me chama no LinkedIn](https://www.linkedin.com/in/jonathannwokolo)** ou escreve para `devnwokolo@gmail.com`.
 
 </div>
