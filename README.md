@@ -20,7 +20,6 @@ Antes disso, passei pelo suporte técnico. Foi lá que aprendi a investigar um p
 ```typescript
 const jonathan = {
   local: "São Paulo, Brasil 🇧🇷",
-  formacao: "Análise e Desenvolvimento de Sistemas (até 2028)",
   combustivel: "café ☕",
   trilhaSonora: "lo-fi",
   meta: "evoluir 1% a cada dia",
@@ -30,11 +29,17 @@ const jonathan = {
 
 ## Onde já coloquei a mão
 
-**[WeParty](https://www.wepartyapp.com)** · plataforma de descoberta e gestão de eventos<br>
-Atuei no app do consumidor, no CMS em Next.js e na API com NestJS, Prisma e PostgreSQL.
+**[WeParty](https://www.wepartyapp.com)** · rede social para descobrir e divulgar eventos<br>
+Trabalhei nas telas que o público usa para encontrar eventos, comentar e seguir pessoas. Também criei partes do painel onde a equipe administra eventos, usuários e denúncias, e do servidor que faz tudo isso funcionar.<br>
+<sub>Vue.js · Next.js · NestJS · Prisma · PostgreSQL</sub>
+
+**[Lelume](https://lelume.com.br)** · biblioteca digital de e-books e audiolivros por assinatura<br>
+Fui responsável pela landing page que apresenta o serviço e trabalhei no painel de vouchers, que libera o acesso à biblioteca.<br>
+<sub>Integração com Supabase</sub>
 
 **[We Techhub](https://www.wetechhub.com.br)** · site institucional<br>
-Desenvolvi a landing page e conduzi a migração de Vue.js para React.
+Desenvolvi a landing page da empresa e conduzi a migração do site de Vue.js para React.<br>
+<sub>React · Vue.js · TypeScript · Tailwind CSS</sub>
 
 ## Projetos que saíram da minha cabeça
 
@@ -50,6 +55,15 @@ Tem mais no [portfólio](https://jonathannwokolo.com), incluindo Pokémon, Super
 ## Minha caixa de ferramentas
 
 <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,tailwind,nodejs,nestjs,prisma,postgres,supabase,cypress,git&perline=13" alt="TypeScript, JavaScript, React, Next.js, Vue.js, Tailwind CSS, Node.js, NestJS, Prisma, PostgreSQL, Supabase, Cypress e Git"/>
+
+## Meu GitHub em números
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JonathanNwokolo/JonathanNwokolo/output/stats-dark.svg">
+  <img width="100%" alt="Painel com minhas contribuições por mês, pull requests e linguagens no GitHub" src="https://raw.githubusercontent.com/JonathanNwokolo/JonathanNwokolo/output/stats-light.svg">
+</picture>
+
+<sub>Atualizado automaticamente a cada 12 horas.</sub>
 
 ## A cobrinha continua com fome 🐍
 

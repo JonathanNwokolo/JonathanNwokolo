@@ -19,6 +19,22 @@ jobs:
     timeout-minutes: 5
     
     steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate stats panel
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        # Se a coleta falhar, mantém o último painel publicado
+        run: |
+          node .github/scripts/stats.mjs JonathanNwokolo || {
+            echo "::warning::Falha ao gerar o painel; mantendo a versão anterior"
+            sudo mkdir -p dist && sudo chown -R "$USER" dist
+            for theme in dark light; do
+              curl -fsSL "https://raw.githubusercontent.com/${{ github.repository }}/output/stats-$theme.svg" -o "dist/stats-$theme.svg" || true
+            done
+          }
+
       - name: Generate github-contribution-grid-snake.svg
         uses: Platane/snk/svg-only@v3
         with:
