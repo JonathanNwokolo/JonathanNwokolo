@@ -30,7 +30,7 @@ const jonathan = {
 ## Onde já coloquei a mão
 
 **[WeParty](https://www.wepartyapp.com)** · rede social para descobrir e divulgar eventos<br>
-Trabalhei nas telas que o público usa para encontrar eventos, comentar e seguir pessoas. Também criei partes do painel onde a equipe administra eventos, usuários e denúncias, e do servidor que faz tudo isso funcionar.<br>
+Participei do redesign do site e trabalhei nas telas que o público usa para encontrar eventos, comentar e seguir pessoas. Também criei partes do painel onde a equipe administra eventos, usuários e denúncias. No back-end, criei endpoints da API e fiz a conexão deles com as telas.<br>
 <sub>Vue.js · Next.js · NestJS · Prisma · PostgreSQL</sub>
 
 **[Lelume](https://lelume.com.br)** · biblioteca digital de e-books e audiolivros por assinatura<br>
@@ -48,9 +48,11 @@ Desenvolvi a landing page da empresa e conduzi a migração do site de Vue.js pa
 | **[GitHub RPG](https://githubrpg.vercel.app)** ([código](https://github.com/JonathanNwokolo/GitHubRPG)) | Transforma seu perfil do GitHub em uma ficha de RPG, com classe, atributos e duelos | Next.js, TypeScript, Tailwind |
 | **[Doce Certo](https://docecerto-rouge.vercel.app)** ([código](https://github.com/JonathanNwokolo/docecerto)) | Calcula custo e preço de venda para confeiteiros, para o lucro não virar brinde | React, TypeScript, Hono |
 | **[DevStudy](https://dev-study-rho.vercel.app)** ([código](https://github.com/JonathanNwokolo/-DevStudy-)) | Minha cola de HTML, CSS e JavaScript, agora aberta para todo mundo | Eleventy, JavaScript, Playwright |
-| **[Julius](https://julios-app.vercel.app)** ([código](https://github.com/JonathanNwokolo/JuliosAPP)) | Controla entradas, saídas e saldo, com gráficos | Vue.js, JavaScript |
 
-Tem mais no [portfólio](https://jonathannwokolo.com), incluindo Pokémon, Super Mario e um multiverso do Homem-Aranha.
+## Projetos que fiz acompanhando cursos da DIO
+
+- **[Julius](https://julios-app.vercel.app)** ([código](https://github.com/JonathanNwokolo/JuliosAPP)): controla entradas, saídas e saldo, com gráficos. Feito com Vue.js e JavaScript.
+- **Pokémon, Super Mario e um multiverso do Homem-Aranha**: estão no [portfólio](https://jonathannwokolo.com).
 
 ## Minha caixa de ferramentas
 
